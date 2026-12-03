@@ -4,7 +4,7 @@ This project enables AI-assisted development of Power BI dataflows, semantic mod
 
 ## Work tracking
 
-Forward scope lives in the **Project - PBI Platform** ClickUp list: `901817472504` — https://app.clickup.com/901817472504.
+Forward scope is tracked in this repo (git/PR history), and the old **Project - PBI Platform** ClickUp list `901817472504` (https://app.clickup.com/901817472504) is reference only.
 
 ## Current Deployment
 
